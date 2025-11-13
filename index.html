@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Consultorios San Pedro + Onboarding de Marca Personal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Consultorios médicos flexibles en San Pedro con servicio de onboarding de marca personal para médicos especialistas recién titulados." />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-30 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <div class="flex items-center space-x-2">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-emerald-500 to-teal-500 flex items-center justify-center text-white font-bold text-lg">
+          M
+        </div>
+        <div class="leading-tight">
+          <p class="font-semibold text-slate-900 text-sm sm:text-base">
+            Médicos San Pedro
+          </p>
+          <p class="text-xs text-slate-500">
+            Consultorios + Marca Personal
+          </p>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center space-x-6 text-sm font-medium">
+        <a href="#como-funciona" class="text-slate-600 hover:text-emerald-600 transition">Cómo funciona</a>
+        <a href="#beneficios" class="text-slate-600 hover:text-emerald-600 transition">Beneficios</a>
+        <a href="#onboarding" class="text-slate-600 hover:text-emerald-600 transition">Onboarding Marca Personal</a>
+        <a href="#faq" class="text-slate-600 hover:text-emerald-600 transition">FAQ</a>
+      </nav>
+      <a href="#contacto" class="hidden sm:inline-flex px-4 py-2 rounded-full bg-emerald-600 text-white text-sm font-semibold shadow-md hover:bg-emerald-700 transition">
+        Agenda una llamada
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-emerald-50 via-teal-50 to-slate-50 pointer-events-none"></div>
+    <div class="absolute -right-40 -top-40 w-80 h-80 rounded-full bg-gradient-to-tr from-emerald-400/20 via-teal-400/10 to-sky-400/10 blur-3xl"></div>
+    <div class="absolute -left-32 bottom-0 w-72 h-72 rounded-full bg-gradient-to-tr from-sky-400/10 via-emerald-400/10 to-emerald-500/10 blur-3xl"></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 lg:pt-16 lg:pb-24">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <!-- Texto hero -->
+        <div>
+          <span class="inline-flex items-center px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-semibold mb-4">
+            Nuevo espacio para médicos especialistas en San Pedro
+          </span>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 mb-4">
+            Consultorios flexibles en San Pedro<br class="hidden sm:block" />
+            <span class="text-emerald-600">con onboarding de marca personal incluido.</span>
+          </h1>
+          <p class="text-base sm:text-lg text-slate-600 mb-6 leading-relaxed">
+            Empieza a atender pacientes en una zona de alto poder adquisitivo sin amarrarte a rentas fijas, depósitos exagerados ni contratos largos. 
+            Renta por hora, turno o evento y recibe acompañamiento para construir tu marca personal médica desde el día uno.
+          </p>
+          <ul class="space-y-2 text-sm sm:text-base text-slate-700 mb-8">
+            <li class="flex items-start">
+              <span class="mt-1 w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs mr-3">✓</span>
+              Ubicación aspiracional en San Pedro que refuerza tu credibilidad.
+            </li>
+            <li class="flex items-start">
+              <span class="mt-1 w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs mr-3">✓</span>
+              Modelos flexibles de renta alineados al tamaño actual de tu cartera de pacientes.
+            </li>
+            <li class="flex items-start">
+              <span class="mt-1 w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs mr-3">✓</span>
+              Servicio de onboarding de marca personal para despegar tu presencia profesional.
+            </li>
+          </ul>
+          <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+            <a href="#contacto" class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-emerald-600 text-white text-sm sm:text-base font-semibold shadow-lg hover:bg-emerald-700 transition">
+              Quiero más información
+            </a>
+            <p class="text-xs sm:text-sm text-slate-500">
+              Respuesta en menos de 24 horas hábiles a tu correo.
+            </p>
+          </div>
+        </div>
+
+        <!-- Imagen hero -->
+        <div class="relative">
+          <div class="rounded-3xl overflow-hidden shadow-xl bg-white border border-slate-100">
+            <img
+              src="https://img.freepik.com/foto-gratis/doctor-sonriente-tiro-medio-posando_23-2148496488.jpg"
+              alt="Médico joven en consultorio moderno"
+              class="w-full h-72 sm:h-80 lg:h-96 object-cover"
+            />
+          </div>
+          <div class="absolute -bottom-6 -left-4 sm:-left-6 bg-white shadow-lg border border-emerald-100 rounded-2xl px-4 py-3 flex items-center space-x-3 text-xs sm:text-sm">
+            <div class="w-9 h-9 rounded-full overflow-hidden">
+              <img
+                src="https://img.freepik.com/imagen-ia-gratis/retrato-mujer-que-trabaja-sistema-salud-como-pediatra_23-2151717870.jpg"
+                alt="Especialista joven"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div>
+              <p class="font-semibold text-slate-800">“Así se ve mi consultorio ideal”.</p>
+              <p class="text-slate-500 text-[11px]">Dermatóloga, 30 años · San Pedro</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona" class="py-14 sm:py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-2">
+          ¿Cómo funciona el modelo?
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
+          Diseñado para especialistas recién titulados que quieren crecer con orden, sin asumir riesgos desproporcionados.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-6">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-semibold mb-3">
+            1
+          </div>
+          <h3 class="font-semibold text-slate-900 mb-2">Define cómo quieres empezar</h3>
+          <p class="text-sm text-slate-600">
+            Elige entre renta por hora, por turno o por evento, según el tamaño actual de tu cartera y tu disponibilidad de agenda.
+          </p>
+        </div>
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-6">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-semibold mb-3">
+            2
+          </div>
+          <h3 class="font-semibold text-slate-900 mb-2">Acceso a consultorios aspiracionales</h3>
+          <p class="text-sm text-slate-600">
+            Consultorios equipados en zona premium de San Pedro, pensados para proyectar confianza y profesionalismo a tus pacientes.
+          </p>
+        </div>
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-6">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-semibold mb-3">
+            3
+          </div>
+          <h3 class="font-semibold text-slate-900 mb-2">Onboarding de marca personal</h3>
+          <p class="text-sm text-slate-600">
+            Te acompañamos a construir tu presencia profesional (online y offline) para que el consultorio no solo exista, sino que se llene.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section id="beneficios" class="py-14 sm:py-16 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">
+            Pensado para médicos que están construyendo su cartera, no para grandes grupos hospitalarios.
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600 mb-5">
+            Sabemos que estás en la etapa en la que cada paciente cuenta. Por eso, el modelo busca maximizar tu credibilidad y presencia sin obligarte a asumir costos fijos que no van con tu realidad actual.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-4 text-sm">
+            <div class="bg-white border border-slate-100 rounded-2xl p-4">
+              <p class="font-semibold text-slate-900 mb-1">Riesgo financiero controlado</p>
+              <p class="text-slate-600 text-xs sm:text-sm">
+                Sin contratos de años ni depósitos desproporcionados. Pagas por lo que realmente usas.
+              </p>
+            </div>
+            <div class="bg-white border border-slate-100 rounded-2xl p-4">
+              <p class="font-semibold text-slate-900 mb-1">Ubicación que inspira confianza</p>
+              <p class="text-slate-600 text-xs sm:text-sm">
+                San Pedro como aliado de tu posicionamiento profesional.
+              </p>
+            </div>
+            <div class="bg-white border border-slate-100 rounded-2xl p-4">
+              <p class="font-semibold text-slate-900 mb-1">Servicios integrados</p>
+              <p class="text-slate-600 text-xs sm:text-sm">
+                Apoyo en gestión, agenda y logística para que te enfoques en el paciente.
+              </p>
+            </div>
+            <div class="bg-white border border-slate-100 rounded-2xl p-4">
+              <p class="font-semibold text-slate-900 mb-1">Marca personal desde el inicio</p>
+              <p class="text-slate-600 text-xs sm:text-sm">
+                No solo un espacio físico: construimos contigo una marca médica sólida y coherente.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <div class="rounded-2xl overflow-hidden shadow-md border border-slate-100">
+            <img
+              src="https://img.freepik.com/foto-gratis/hombres-mujeres-batas-hospital-sostienen-equipos-medicos-sus-manos_1157-30220.jpg"
+              alt="Equipo de médicos jóvenes"
+              class="w-full h-56 sm:h-64 object-cover"
+            />
+          </div>
+          <div class="bg-emerald-600 text-white rounded-2xl p-5 text-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+              <p class="font-semibold">“No quería firmar un contrato de 3 años sin saber si tendría pacientes suficientes.”</p>
+              <p class="text-emerald-100 text-xs mt-1">Ginecóloga, 32 años · Recién titulada</p>
+            </div>
+            <a href="#contacto" class="inline-flex items-center justify-center px-4 py-2 rounded-full bg-white/10 border border-white/30 text-xs font-semibold hover:bg-white/15 transition">
+              Quiero explorar opciones
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONBOARDING MARCA PERSONAL -->
+  <section id="onboarding" class="py-14 sm:py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-2">
+          Onboarding de Marca Personal integrado a tu consultorio
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600 max-w-3xl mx-auto">
+          No se trata solo de tener un consultorio bonito. Se trata de que los pacientes correctos te encuentren, te recuerden y te recomienden.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 text-sm">
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-5">
+          <p class="font-semibold text-slate-900 mb-2">Diagnóstico de tu perfil profesional</p>
+          <p class="text-slate-600">
+            Revisamos tu especialidad, etapa de carrera, tipo de paciente al que quieres llegar y diferenciadores frente a otros médicos.
+          </p>
+        </div>
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-5">
+          <p class="font-semibold text-slate-900 mb-2">Definición de propuesta de valor médica</p>
+          <p class="text-slate-600">
+            Clarificamos el “por qué tú” en un lenguaje claro y humano que conecte con tus pacientes ideales.
+          </p>
+        </div>
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-5">
+          <p class="font-semibold text-slate-900 mb-2">Presencia digital básica</p>
+          <p class="text-slate-600">
+            Soporte para perfilar tu presencia en plataformas clave (directorios médicos, redes profesionales, etc.).
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-emerald-50 border border-emerald-100 rounded-2xl p-5 sm:p-6 text-sm flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p class="font-semibold text-emerald-900">El onboarding de marca personal está integrado a la renta del consultorio.</p>
+          <p class="text-emerald-800 text-xs sm:text-sm mt-1">
+            Desde el inicio tienes un acompañamiento estructurado para no “improvisar” tu posicionamiento como especialista.
+          </p>
+        </div>
+        <a href="#contacto" class="inline-flex items-center justify-center px-4 py-2 rounded-full bg-emerald-600 text-white text-xs font-semibold shadow hover:bg-emerald-700 transition">
+          Quiero conocer el detalle del onboarding
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-14 sm:py-16 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-2">
+          Preguntas frecuentes
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600">
+          Algunas de las dudas más comunes de médicos recién titulados.
+        </p>
+      </div>
+
+      <div class="space-y-4 text-sm">
+        <details class="bg-white border border-slate-100 rounded-xl p-4" open>
+          <summary class="font-semibold text-slate-900 cursor-pointer">
+            ¿Tengo que firmar un contrato de largo plazo?
+          </summary>
+          <p class="text-slate-600 mt-2">
+            El modelo está pensado para ser flexible. Existen opciones por hora, por turno o por evento, con condiciones mucho más ligeras que una renta tradicional fija.
+          </p>
+        </details>
+
+        <details class="bg-white border border-slate-100 rounded-xl p-4">
+          <summary class="font-semibold text-slate-900 cursor-pointer">
+            ¿El servicio de marca personal tiene un costo adicional?
+          </summary>
+          <p class="text-slate-600 mt-2">
+            El onboarding de marca personal viene integrado al esquema de renta del consultorio. En la llamada te explicamos en detalle qué incluye y cómo se integra a la inversión total.
+          </p>
+        </details>
+
+        <details class="bg-white border border-slate-100 rounded-xl p-4">
+          <summary class="font-semibold text-slate-900 cursor-pointer">
+            ¿En qué zona de San Pedro se ubican los consultorios?
+          </summary>
+          <p class="text-slate-600 mt-2">
+            La intención es enfocarnos en zonas de alto poder adquisitivo y fácil acceso dentro de San Pedro Garza García. En el primer contacto te compartimos ubicaciones y opciones específicas.
+          </p>
+        </details>
+
+        <details class="bg-white border border-slate-100 rounded-xl p-4">
+          <summary class="font-semibold text-slate-900 cursor-pointer">
+            ¿Puedo iniciar con pocas horas y luego crecer?
+          </summary>
+          <p class="text-slate-600 mt-2">
+            Sí. La idea es acompañarte en tu evolución: puedes empezar de forma muy acotada y aumentar turnos o eventos conforme tu agenda se llene.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO / FORMULARIO -->
+  <section id="contacto" class="py-14 sm:py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">
+            Cuéntanos en qué etapa estás y te contactamos.
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600 mb-4">
+            Comparte algunos datos básicos sobre tu especialidad y tus necesidades actuales. Usaremos esta información únicamente para contactarte y entender mejor cómo apoyarte.
+          </p>
+          <div class="bg-slate-50 border border-slate-100 rounded-2xl p-4 text-sm">
+            <p class="font-semibold text-slate-900 mb-1">Correo de contacto</p>
+            <a href="mailto:antonioramos1404@gmail.com" class="text-emerald-700 hover:underline">
+              antonioramos1404@gmail.com
+            </a>
+            <p class="text-slate-500 text-xs mt-2">
+              Te responderemos con propuestas concretas de horarios, modalidades y próximos pasos para tu consultorio y tu marca personal.
+            </p>
+          </div>
+        </div>
+
+        <!-- IMPORTANTE: Cambia el action por tu endpoint real cuando lo tengas -->
+        <form
+          action="https://tu-endpoint-aqui.com/form" 
+          method="POST"
+          class="bg-slate-50 border border-slate-100 rounded-2xl p-5 sm:p-6 space-y-4 text-sm"
+        >
+          <input type="hidden" name="origen" value="Landing Médicos San Pedro + Onboarding Marca Personal" />
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="nombre" class="block font-medium text-slate-800 mb-1">Nombre completo</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                required
+                class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 bg-white"
+                placeholder="Ej. Dra. Ana Pérez"
+              />
+            </div>
+            <div>
+              <label for="especialidad" class="block font-medium text-slate-800 mb-1">Especialidad</label>
+              <input
+                type="text"
+                id="especialidad"
+                name="especialidad"
+                required
+                class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 bg-white"
+                placeholder="Dermatología, Ginecología, etc."
+              />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="anios_titulacion" class="block font-medium text-slate-800 mb-1">Años desde tu titulación</label>
+              <select
+                id="anios_titulacion"
+                name="anios_titulacion"
+                class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+              >
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option value="0-1">0–1 años</option>
+                <option value="1-3">1–3 años</option>
+                <option value="3-5">3–5 años</option>
+                <option value="5-mas">Más de 5 años</option>
+              </select>
+            </div>
+            <div>
+              <label for="zona_preferida" class="block font-medium text-slate-800 mb-1">Zona preferida en San Pedro</label>
+              <input
+                type="text"
+                id="zona_preferida"
+                name="zona_preferida"
+                class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 bg-white"
+                placeholder="Ej. Valle, Del Valle, San Agustín, etc."
+              />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="email" class="block font-medium text-slate-800 mb-1">Correo electrónico</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 bg-white"
+                placeholder="tucorreo@ejemplo.com"
+              />
+            </div>
+            <div>
+              <label for="telefono" class="block font-medium text-slate-800 mb-1">Teléfono / WhatsApp</label>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 bg-white"
+                placeholder="10 dígitos"
+              />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="modalidad_renta" class="block font-medium text-slate-800 mb-1">Modalidad de renta de interés</label>
+              <select
+                id="modalidad_renta"
+                name="modalidad_renta"
+                class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+              >
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option value="hora">Por hora</option>
+                <option value="turno">Por turno</option>
+                <option value="evento">Por evento</option>
+                <option value="mixto">Combinación / A evaluar</option>
+              </select>
+            </div>
+            <div>
+              <label for="inicio_estimado" class="block font-medium text-slate-800 mb-1">Fecha estimada para iniciar</label>
+              <input
+                type="date"
+                id="inicio_estimado"
+                name="inicio_estimado"
+                class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label class="inline-flex items-center text-xs sm:text-sm text-slate-700">
+              <input
+                type="checkbox"
+                name="interes_onboarding"
+                value="si"
+                class="rounded border-slate-300 text-emerald-600 focus:ring-emerald-500"
+                checked
+              />
+            <span class="ml-2">
+              Me interesa incluir el servicio de Onboarding de Marca Personal como parte de la propuesta.
+            </span>
+            </label>
+          </div>
+
+          <div>
+            <label for="mensaje" class="block font-medium text-slate-800 mb-1">Cuéntanos brevemente qué necesitas</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="4"
+              class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+              placeholder="Ej. 'Quiero iniciar con 1 turno a la semana, soy pediatra recién titulada y aún estoy construyendo mi base de pacientes.'"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-full bg-emerald-600 text-white text-sm font-semibold shadow-md hover:bg-emerald-700 transition"
+          >
+            Enviar mi información
+          </button>
+
+          <p class="text-[11px] text-slate-500">
+            Al enviar este formulario aceptas ser contactado(a) por correo y/o teléfono exclusivamente para compartirte opciones relacionadas con este servicio.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-200 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <p>© <span id="year"></span> Médicos San Pedro · Consultorios + Marca Personal.</p>
+      <p>Contacto: <a href="mailto:antonioramos1404@gmail.com" class="text-emerald-700 hover:underline">antonioramos1404@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Año dinámico en el footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
